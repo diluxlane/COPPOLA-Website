@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COPPOLA — Film Production</title>
+<meta name="description" content="COPPOLA — a film production concept site for LOCAN. Concept project by Zyberlane.">
+<meta name="theme-color" content="#000000">
+<script>if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.className+=" js-anim";}</script>
+<style>.boot{position:fixed;inset:0;z-index:200;background:#000}.boot--out{opacity:0;pointer-events:none;transition:opacity .22s linear}</style>
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<meta property="og:title" content="COPPOLA — Film Production">
+<meta property="og:description" content="A film production concept site for LOCAN. Concept project by Zyberlane.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/og-cop.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/DMSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/hero-bg-1920.webp" media="(min-width: 721px)">
+<link rel="preload" as="image" href="assets/img/hero-bg-1024.webp" media="(max-width: 720px)">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="boot" id="boot" aria-hidden="true"></div>
+
+<header class="hdr" id="hdr">
+  <a class="hdr__logo" href="#top" aria-label="COPPOLA home">
+    <img src="assets/img/logo.png" width="218" height="28" alt="COPPOLA">
+  </a>
+  <nav class="hdr__nav" aria-label="Main">
+    <ul>
+      <li><a href="#" data-dead>Home</a></li>
+      <li><a href="#" data-dead>Pages</a></li>
+      <li><a href="#" data-dead>Portfolio</a></li>
+      <li><a href="#" data-dead>Blog</a></li>
+      <li><a href="#" data-dead>Shop</a></li>
+    </ul>
+  </nav>
+  <div class="hdr__right">
+    <a class="btn" href="#" data-dead>Get Tickets</a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <a class="sticky__logo" href="#top" tabindex="-1"><img src="assets/img/logo.png" width="218" height="28" alt="COPPOLA"></a>
+  <nav class="sticky__nav" aria-label="Main (sticky)">
+    <ul>
+      <li><a href="#" data-dead tabindex="-1">Home</a></li>
+      <li><a href="#" data-dead tabindex="-1">Pages</a></li>
+      <li><a href="#" data-dead tabindex="-1">Portfolio</a></li>
+      <li><a href="#" data-dead tabindex="-1">Blog</a></li>
+      <li><a href="#" data-dead tabindex="-1">Shop</a></li>
+    </ul>
+  </nav>
+  <button class="burger sticky__burger" type="button" data-menu-open aria-label="Open menu" tabindex="-1">
+    <span></span><span></span>
+  </button>
+</div>
+
+<main id="top">
+  <section class="hero" id="hero">
+    <picture class="hero__bg">
+      <source media="(max-width: 720px)" srcset="assets/img/hero-bg-1024.webp">
+      <img src="assets/img/hero-bg-1920.webp" alt="" width="1920" height="1280" fetchpriority="high" decoding="async">
+    </picture>
+    <picture class="hero__car">
+      <source media="(max-width: 720px)" srcset="assets/img/hero-car-1280.webp">
+      <img src="assets/img/hero-car-2020.webp" alt="A black vintage car idling outside a lit building at night" width="2020" height="1027" fetchpriority="high" decoding="async">
+    </picture>
+
+    <div class="hero__stage">
+      <p class="hero__eyebrow">Select Production Presents</p>
+
+      <h1 class="hero__word">
+        <span class="hero__effect"><img src="assets/img/type-effect.webp" alt="" width="956" height="312" decoding="async"></span>
+        <svg class="word" viewBox="0 0 388 107" role="img" aria-label="LOCAN" preserveAspectRatio="xMidYMid meet">
+          <text class="word__text" x="0" y="106.5" font-family="Anton" font-size="150" letter-spacing="7" fill="#f1a619">LOCAN</text>
+          <image href="assets/img/letter-l.png" x="0" y="0" width="63" height="107" preserveAspectRatio="none"/>
+          <image href="assets/img/letter-o.png" x="67" y="0" width="80" height="107" preserveAspectRatio="none"/>
+          <image href="assets/img/letter-g.png" x="146" y="0" width="80" height="107" preserveAspectRatio="none"/>
+          <image href="assets/img/letter-a.png" x="226" y="0" width="80" height="107" preserveAspectRatio="none"/>
+          <image href="assets/img/letter-n.png" x="305" y="0" width="82" height="107" preserveAspectRatio="none"/>
+        </svg>
+      </h1>
+
+      <div class="hero__right">
+        <blockquote class="hero__quote">
+          <p class="hero__quoteText">“Thrilling adventure that will keep you on edge.”</p>
+          <p class="hero__attr">Yasmin Bergam, Movie Magazine</p>
+        </blockquote>
+        <ul class="hero__laurels" aria-label="Awards">
+          <li><img src="assets/img/laurel-1.png" alt="Best Picture of the year" width="112" height="95"></li>
+          <li><img src="assets/img/laurel-2.png" alt="Best Director" width="112" height="95"></li>
+          <li><img src="assets/img/laurel-3.png" alt="Best Director of the year" width="112" height="95"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="syn">
+    <div class="wrap syn__grid">
+      <div class="syn__left">
+        <p class="label">Synopsis</p>
+        <h2 class="syn__title">The telling of two intertwining lives. Mass <span class="u">destruction.<svg class="u__svg" xmlns="http://www.w3.org/2000/svg" width="389.9833" height="51.6125" viewBox="0 0 389.9833 51.6125" preserveAspectRatio="none" aria-hidden="true"><path d="M6.697,10.2755,386.9679.453C356.6,8.9365,325.1665,13.1211,293.7054,15.216c-27.8931,1.8573-55.8658,2.09-83.82,2.3228L.0037,19.2839,329.2261,22.55C253.3036,42.1961,173.6777,40.6567,95.9721,51.2409" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></h2>
+      </div>
+      <div class="syn__right">
+        <p>Cum sociis Theme natoque penatibus et magnis dis part montes, nascetur ridiculus mus. Aliquam loremante, dapibus in, viverra. Dolor orem Ipsn vuctor aliquet re ipsum dolor sit amet rem Ipsn gravida nibh vel velit auct Curabitur ullamcorper ultricies nisi. Nam eget, etiam mea.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="rail" id="films" aria-label="Films">
+    <div class="rail__view">
+      <div class="rail__track" id="railTrack">
+        <article class="film" data-video="assets/video/hotel-rose.mp4">
+          <img class="film__img" src="assets/img/film-hotel-rose-1400.webp" srcset="assets/img/film-hotel-rose-800.webp 800w, assets/img/film-hotel-rose-1400.webp 1400w" sizes="(max-width: 720px) 82vw, 60vw" alt="A woman lit in blue beside a goldfish bowl" width="1400" height="730" decoding="async">
+          <span class="film__shade"></span>
+          <a class="film__hit" href="#" data-dead aria-label="Hotel Rose — concept project"></a>
+          <button class="film__play" type="button" aria-label="Play the Hotel Rose trailer">
+            <svg viewBox="0 0 62 62" width="62" height="62" aria-hidden="true"><polygon class="pl-fill" points="38.28 31 27.028 24.504 27.028 37.496 38.28 31"/><circle cx="31" cy="31" r="30"/></svg>
+          </button>
+          <div class="film__info">
+            <h3 class="film__title"><a href="#" data-dead>Hotel Rose</a></h3>
+            <p class="film__meta"><a href="#" data-dead>Huang Jordan</a><span>/</span><a href="#" data-dead>Vietnam</a></p>
+          </div>
+        </article>
+        <article class="film" data-video="assets/video/blue-room.mp4">
+          <img class="film__img" src="assets/img/film-blue-room-1400.webp" srcset="assets/img/film-blue-room-800.webp 800w, assets/img/film-blue-room-1400.webp 1400w" sizes="(max-width: 720px) 82vw, 60vw" alt="Two people at a table in a neon-lit bar" width="1400" height="730" decoding="async">
+          <span class="film__shade"></span>
+          <a class="film__hit" href="#" data-dead aria-label="Blue Room — concept project"></a>
+          <button class="film__play" type="button" aria-label="Play the Blue Room trailer">
+            <svg viewBox="0 0 62 62" width="62" height="62" aria-hidden="true"><polygon class="pl-fill" points="38.28 31 27.028 24.504 27.028 37.496 38.28 31"/><circle cx="31" cy="31" r="30"/></svg>
+          </button>
+          <div class="film__info">
+            <h3 class="film__title"><a href="#" data-dead>Blue Room</a></h3>
+            <p class="film__meta"><a href="#" data-dead>Naomi Takeda</a><span>/</span><a href="#" data-dead>Japan</a></p>
+          </div>
+        </article>
+        <article class="film" data-video="assets/video/berlin-texas.mp4">
+          <img class="film__img" src="assets/img/film-berlin-texas-1400.webp" srcset="assets/img/film-berlin-texas-800.webp 800w, assets/img/film-berlin-texas-1400.webp 1400w" sizes="(max-width: 720px) 82vw, 60vw" alt="A driver behind the wheel of a vintage car at night" width="1400" height="730" decoding="async">
+          <span class="film__shade"></span>
+          <a class="film__hit" href="#" data-dead aria-label="Berlin, Texas — concept project"></a>
+          <button class="film__play" type="button" aria-label="Play the Berlin, Texas trailer">
+            <svg viewBox="0 0 62 62" width="62" height="62" aria-hidden="true"><polygon class="pl-fill" points="38.28 31 27.028 24.504 27.028 37.496 38.28 31"/><circle cx="31" cy="31" r="30"/></svg>
+          </button>
+          <div class="film__info">
+            <h3 class="film__title"><a href="#" data-dead>Berlin, Texas</a></h3>
+            <p class="film__meta"><a href="#" data-dead>Lourdes Kumar</a><span>/</span><a href="#" data-dead>Germany</a></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="news">
+    <div class="wrap">
+      <h2 class="label">News</h2>
+      <div class="news__grid">
+        <article class="card">
+          <img class="card__img" src="assets/img/news-brian-1300.webp" srcset="assets/img/news-brian-800.webp 800w, assets/img/news-brian-1300.webp 1300w" sizes="(max-width: 720px) 100vw, 50vw" alt="A face pressed close to a fish tank, lit in blue" width="1300" height="1137" loading="lazy" decoding="async">
+          <span class="card__shade"></span>
+          <a class="card__hit" href="#" data-dead aria-label="Interview with movie producer Brian harington — concept project"></a>
+          <div class="card__body">
+            <div class="card__meta"><span class="pill">Artwork</span><span class="card__date">December 10</span></div>
+            <h3 class="card__title">Interview with movie producer Brian harington</h3>
+            <span class="card__more">View More <svg viewBox="0 0 12.0148 12.0143" width="12" height="12" aria-hidden="true"><line x1="0.7071" y1="11.3071" x2="10.6066" y2="1.4077" fill="none" stroke="currentColor" stroke-width="1"/><polyline points="1.015 1 11.015 1 11.015 11" fill="none" stroke="currentColor" stroke-width="1"/></svg></span>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__img" src="assets/img/news-sebastian-1300.webp" srcset="assets/img/news-sebastian-800.webp 800w, assets/img/news-sebastian-1300.webp 1300w" sizes="(max-width: 720px) 100vw, 50vw" alt="A woman on a red telephone in a green-lit room" width="1300" height="723" loading="lazy" decoding="async">
+          <span class="card__shade"></span>
+          <a class="card__hit" href="#" data-dead aria-label="Interview in London with movie producer Sebastian ring — concept project"></a>
+          <div class="card__body">
+            <div class="card__meta"><span class="pill">Artwork</span><span class="card__date">December 10</span></div>
+            <h3 class="card__title">Interview in London with movie producer Sebastian ring</h3>
+            <span class="card__more">View More <svg viewBox="0 0 12.0148 12.0143" width="12" height="12" aria-hidden="true"><line x1="0.7071" y1="11.3071" x2="10.6066" y2="1.4077" fill="none" stroke="currentColor" stroke-width="1"/><polyline points="1.015 1 11.015 1 11.015 11" fill="none" stroke="currentColor" stroke-width="1"/></svg></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__row">
+    <div class="foot__links">
+      <button class="foot__i" type="button" data-credit aria-label="Concept credits">i</button>
+      <a class="foot__link" href="https://zyberlane.com" target="_blank" rel="noopener">Presented by Zyberlane ↗</a>
+    </div>
+    <p class="foot__copy">© 2026 COPPOLA — Concept project</p>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<section class="sheet credits" id="credits" role="dialog" aria-modal="true" aria-labelledby="creditsTitle" aria-hidden="true">
+  <button class="sheet__close" type="button" data-close aria-label="Close">✕</button>
+  <span class="sheet__label">Concept project</span>
+  <h2 id="creditsTitle">This is a concept<br>by Zyberlane</h2>
+  <p>COPPOLA is a design concept built by Zyberlane. This page is a front-end showcase — there is no production studio behind it, no tickets are sold, and every link that would leave the page is switched off.</p>
+  <ul class="sheet__list">
+    <li><b>Concept</b> — Zyberlane</li>
+    <li><b>Inspired by</b> — Qode Interactive</li>
+    <li><b>Build</b> — GSAP, Lenis</li>
+  </ul>
+  <a class="sheet__cta" href="https://zyberlane.com" target="_blank" rel="noopener">zyberlane.com ↗</a>
+</section>
+
+<section class="sheet menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+  <button class="sheet__close" type="button" data-close aria-label="Close menu">✕</button>
+  <nav aria-label="Menu">
+    <ul class="menu__list">
+      <li><a href="#" data-dead>Home</a></li>
+      <li><a href="#" data-dead>Pages</a></li>
+      <li><a href="#" data-dead>Portfolio</a></li>
+      <li><a href="#" data-dead>Blog</a></li>
+      <li><a href="#" data-dead>Shop</a></li>
+    </ul>
+  </nav>
+  <a class="btn menu__btn" href="#" data-dead>Get Tickets</a>
+</section>
+
+<div class="lb" id="lightbox" hidden>
+  <button class="lb__close" type="button" data-close aria-label="Close video">✕</button>
+  <video class="lb__video" id="lbVideo" controls playsinline preload="none"></video>
+</div>
+
+<script>setTimeout(function(){if(!window.__copBooted){document.documentElement.classList.remove("js-anim");var b=document.getElementById("boot");if(b){b.classList.add("boot--out");setTimeout(function(){b.hidden=true;},300);}}},2500)</script>
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
